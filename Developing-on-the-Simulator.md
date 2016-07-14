@@ -14,7 +14,7 @@ The most recent bundle of the simulator should be included in the repository at 
 To run all possible tests on the simulator with code coverage, simply use the command `npm test`. If you would like to run just the unit tests, use the command `npm run unit` of `npm run unit:coverage` if you would like a coverage report of the unit tests. To run just the end-to-end tests, use the command `npm run end-to-end`, note that if the environment variables FOURSQUARE_USERNAME and FOURSQUARE_PASSWORD are undefined the Foursquare oauth tests will be skipped.
 
 ## Folder Stucture
-* Simulator/
+* Simulator
     * Actions <- (Where all Redux actions and thunks go)
         * simulator-actions.js <- (All of the actions and thunks related to updating the state of simulator itself)
         * messaging-actions.js <- (All of the actions and thunks related to communicating between the simulator and the WDCs)
