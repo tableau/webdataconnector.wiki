@@ -4,8 +4,7 @@ Create a Web Data Connector (WDC) when you want to connect to a web data source 
 with JavaScript code that connects to web data (for example, by means of a REST API), converts the data to a JSON format,
 and passes the data to Tableau.
 
-!!! note 
-    This site is for version 3.x of the WDC API, which is compatible only with Tableau 2022.2 and later. Versions 1 and 2 of the WDC API, used with earlier versions of Tableau, are no longer supported. 
+> :note: This site is for version 3.x of the WDC API, which is compatible only with Tableau 2022.2 and later. Versions 1 and 2 of the WDC API, used with earlier versions of Tableau, are no longer supported. 
 
 <!-- There is no upgrade path. 
 
