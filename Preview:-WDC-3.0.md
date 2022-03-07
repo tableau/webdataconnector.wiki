@@ -268,7 +268,7 @@ export default class MyParser extends Parser {
 Some notes:
 * You don't need to write a custom parser for CSV data or for Excel data. The Taco Toolkit contains these parsers. For more information, see ???
 
-# Step 6: Build your connector
+## Step 6: Build your connector
 Enter the command:
 ```
 taco build
