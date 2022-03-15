@@ -21,7 +21,7 @@ To best understand what a WDC is, including how to build one, we recommend that 
 
 1. Make sure you have the following dependencies installed:
     * [node version 16 and npm version 7 and above](https://nodejs.org/en/download/)
-    * Python version 2.5 or above
+    * Python 2.5 or higher
 
 
 1. Open your terminal and type the following command to install the TACO Toolkit:
@@ -69,6 +69,12 @@ To best understand what a WDC is, including how to build one, we recommend that 
    
    <!--   Scot: link terms to gloss or defined elsewhere: handlers, frontend, backend  
    This has created an unpackaged connector. -->
+   
+1. Create the Taco file
+   ```
+   taco pack
+   ```
+   This creates the .taco file
 
 1. Type the following command to run the connector:
 
@@ -76,12 +82,6 @@ To best understand what a WDC is, including how to build one, we recommend that 
    taco run --desktop
    ```
    This starts Tableau Desktop with the appropriate command line parameters pointing it to your newly created connector. 
-   
-1. Create the Taco file
-   ```
-   taco pack
-   ```
-   This creates the .taco file
   
    
 1. Launch the connector in Tableau Desktop.
@@ -91,17 +91,17 @@ To best understand what a WDC is, including how to build one, we recommend that 
    
    <!--  Include image of Tableau connectors with link.   -->
    
-   <!--  Scot: get correct term: mode/phase   -->
+   <!--  Doc note: get correct term: mode/phase   -->
 
-1. Click the **Get Earthquake Data** button.
+1.  Click the **Get Earthquake Data** button.
    Clicking this button closes the browser window. 
 <!--     -->
 <!--  This piece will be important when customizing their own connector: transitions to the extract mode/phase, launching the extractor process that is isolated to this single instance of your connector. The fetcher and parser are executed in this isolated process that runs in a sandbox. -->
 
 
 
-<!-- *Ready to make your own connector? Jump to the [WDC Tutorial]({{ site.baseurl }}/docs/wdc_tutorial).*
-Want to learn more about the Taco Toolkit? See the reference (link here). -->
+*Ready to make your own connector? Jump to the [WDC Tutorial]({{ site.baseurl }}/docs/wdc_tutorial).*
+Want to learn more about the Taco Toolkit? See the reference (link here).
 
 # Create a Connector
 
