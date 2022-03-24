@@ -21,7 +21,9 @@ To best understand what a WDC is, including how to build one, we recommend that 
 
 1. Make sure you have the following dependencies installed:
     * [node version 16 and npm version 7 and above](https://nodejs.org/en/download/)
-    * Python 2.5 or higher
+    * Python 3.7 or higher
+
+   >**Tip**: If you're using Windows and installing Node.js, we recommend that you click the option to install the Python and Visual Studio Build Tools.
 
 
 1. Open your terminal and type the following command to install the TACO Toolkit:
